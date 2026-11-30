@@ -374,7 +374,7 @@ protected:
 	static bool firstTime;
 
 public:
-	static PikiShapeObject* _instances[4];
+	static PikiShapeObject* _instances[6];
 
 	Shape* mShape;          // _00
 	AnimContext mAnimatorA; // _04
