@@ -61,7 +61,7 @@ void PikiShapeObject::exitCourse()
 void PikiShapeObject::init()
 {
 	firstTime     = true;
-	_instances[0] = _instances[1] = _instances[2] = _instances[3] = nullptr;
+	_instances[0] = _instances[1] = _instances[2] = _instances[3] = _instances[4] = _instances[5] = nullptr;
 }
 
 /**
@@ -75,7 +75,7 @@ PikiShapeObject* PikiShapeObject::create(int index)
 		initOnce();
 	}
 	memStat->end("piki animmgr");
-	if (index < 0 || index >= 4) {
+	if (index < 0 || index >= 6) {
 		ERROR("illegal index %d\n", index);
 	}
 	return _instances[index];
@@ -108,6 +108,8 @@ void PikiShapeObject::initOnce()
 	_instances[Yellow]                = new PikiShapeObject(gameflow.loadShape("pikis/yelModel.mod", true));
 	_instances[Yellow]->mAnimMgr      = _instances[Blue]->mAnimMgr;
 	_instances[PIKI_Kinoko]           = new PikiShapeObject(gameflow.loadShape("pikis/kinModel.mod", true));
+	_instances[Purple] = _instances[Red];
+    _instances[White]  = _instances[Blue];
 	_instances[PIKI_Kinoko]->mAnimMgr = _instances[Blue]->mAnimMgr;
 
 	firstTime = false;
