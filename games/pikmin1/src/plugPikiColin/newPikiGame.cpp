@@ -1927,8 +1927,8 @@ ModeState* DayOverModeState::initialisePhaseOne()
 
 		// work out what pikmin to use for bad/neutral ending cutscene
 		u32 badEndingObjFlags   = 0;
-		u32 ids[PikiColorCount] = { Red, Yellow, Blue };
-		for (int i = 0; i < PikiColorCount; i++) {
+		u32 ids[3] = { Red, Yellow, Blue };
+		for (int i = 0; i < 3; i++) {
 			if (playerState->hasContainer(ids[i])) {
 				ADD_ACTOR_PIKMIN_TYPE(badEndingObjFlags, i);
 			}
