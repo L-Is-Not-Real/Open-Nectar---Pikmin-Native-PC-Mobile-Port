@@ -461,6 +461,8 @@ PcHdModelId ViewPiki::hdPikiModel() const
 	case Blue: return PC_HD_MODEL_PIKI_BLUE;
 	case Red: return PC_HD_MODEL_PIKI_RED;
 	case Yellow: return PC_HD_MODEL_PIKI_YELLOW;
+	case Purple: return PC_HD_MODEL_PIKI_PURPLE;
+    case White: return PC_HD_MODEL_PIKI_WHITE;
 	default: return PC_HD_MODEL_COUNT;
 	}
 }
