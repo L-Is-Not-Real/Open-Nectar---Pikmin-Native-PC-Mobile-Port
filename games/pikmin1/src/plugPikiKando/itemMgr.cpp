@@ -1519,7 +1519,7 @@ int ItemMgr::getContainerExitCount()
 		return count;
 	}
 #endif
-	for (int i = PikiMinColor; i < PikiColorCount; i++) {
+	for (int i = PikiMinColor; i < 3; i++) {
 		GoalItem* onyon = getContainer(i);
 		if (onyon) {
 			count += onyon->mPikisToExit;
