@@ -77,7 +77,8 @@ bool BuildingItem::insideSafeArea(immut Vector3f& pos)
  * @todo: Documentation
  */
 GoalItem* ItemMgr::getContainer(int color)
-{
+{ 	if (color == Purple) color = Red;
+	else if (color == White) color = Blue;
 	if (!mMeltingPotMgr) {
 		return nullptr;
 	}
@@ -98,7 +99,8 @@ GoalItem* ItemMgr::getContainer(int color)
 
 #if defined(PIKI_PC_PORT)
 GoalItem* ItemMgr::pcGetContainer(int color, int owner)
-{
+{ 	if (color == Purple) color = Red;
+	else if (color == White) color = Blue;
 	if (!pc_vs_active() || owner < 0 || !mMeltingPotMgr) {
 		return getContainer(color);
 	}
