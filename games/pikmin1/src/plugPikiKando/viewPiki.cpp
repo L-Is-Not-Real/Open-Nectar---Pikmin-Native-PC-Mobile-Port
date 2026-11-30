@@ -43,7 +43,7 @@ DEFINE_ERROR(31)
  */
 DEFINE_PRINT("viewPiki")
 
-PikiShapeObject* PikiShapeObject::_instances[4];
+PikiShapeObject* PikiShapeObject::_instances[6];
 bool PikiShapeObject::firstTime = true;
 
 /**
