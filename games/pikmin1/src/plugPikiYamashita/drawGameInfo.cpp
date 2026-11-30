@@ -317,7 +317,7 @@ struct NaviTexCallBack : public P2DPaneCallBack {
 			if (!mOriginalTex) mOriginalTex = pic->getTexture(0);
 			// Sin caché estática: el registro de gsys se invalida al resetear el
 			// heap del nivel y un puntero guardado quedaba colgando.
-			static const char* kPikiPortrait[PikiColorCount] = { "screen/tex/bp_l64.bti", "screen/tex/rp_l64.bti", "screen/tex/yp_l64.bti" };
+			static const char* kPikiPortrait[PikiColorCount] = { "screen/tex/bp_164.bti", "screen/tex/rp_164.bti", "screen/tex/yp_164.bti", "screen/tex/rp_164.bti", "screen/tex/bp_164.bti"};
 			const int captain  = navi->pcCaptain();
 			const int pikColor = pc_captain_piki_color(captain);
 			Texture* custom    = nullptr;
