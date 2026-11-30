@@ -4241,7 +4241,7 @@ bool Navi::pcDrawAsPikmin(Graphics& gfx)
 	} else {
 		// La textura original es gris y la pinta el color del Pikmin.
 		obj->mShape->mMaterialList->setColour(Piki::pikiColors[color]);
-		static const PcHdModelId kHdPiki[PikiColorCount] = { PC_HD_MODEL_PIKI_BLUE, PC_HD_MODEL_PIKI_RED, PC_HD_MODEL_PIKI_YELLOW };
+		static const PcHdModelId kHdPiki[PikiColorCount] = { PC_HD_MODEL_PIKI_BLUE, PC_HD_MODEL_PIKI_RED, PC_HD_MODEL_PIKI_YELLOW, PC_HD_MODEL_PIKI_PURPLE, PC_HD_MODEL_PIKI_WHITE };
 		const bool p2Drawn = p2Model >= 0 && pc_hd_model_draw_skinned(gfx, obj->mShape, (PcHdModelId)p2Model, pcTint());
 		// Capitán Pikmin de Pikmin 1: el modelo propio de su color, si hay.
 		const char* custom = p2Model < 0 ? pc_pikmin_model_path(color) : nullptr;
