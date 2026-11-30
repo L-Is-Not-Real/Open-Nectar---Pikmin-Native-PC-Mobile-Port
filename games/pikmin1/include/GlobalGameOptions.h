@@ -69,11 +69,13 @@ enum PikiColor {
 	Blue   = 0,
 	Red    = 1,
 	Yellow = 2,
-	PikiColorCount, // 3 - the total number of distinct Pikmin colors
+	Purple = 3,
+	White  = 4,
+	PikiColorCount, // 5 - the total number of distinct Pikmin colors
 
 	PikiMinColor = Blue,
-	PikiMaxColor = Yellow,
-	PIKI_Kinoko  = 3,
+	PikiMaxColor = White,
+	PIKI_Kinoko  = 5,
 };
 
 /**
