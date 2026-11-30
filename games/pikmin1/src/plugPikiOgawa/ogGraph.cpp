@@ -34,6 +34,8 @@ static u8 og_piki_lines_color[PikiColorCount][4] ATTRIBUTE_ALIGN(32) = {
 	{ 000, 192, 255, 255 }, // Blue
 	{ 255, 000, 000, 255 }, // Red
 	{ 255, 255, 000, 255 }, // Yellow
+	{ 160, 000, 255, 255 }, // Purple
+	{ 255, 255, 255, 255 }, // White
 };
 
 /**
@@ -52,7 +54,9 @@ ogGraphMgr::ogGraphMgr(P2DScreen* screen)
 		mHasColor[Blue]   = playerState->displayPikiCount(Blue);
 		mHasColor[Red]    = playerState->displayPikiCount(Red);
 		mHasColor[Yellow] = playerState->displayPikiCount(Yellow);
-	}
+        mHasColor[Purple] = false;
+ 	    mHasColor[White]  = false;
+	}	
 
 	MakeData();
 }
