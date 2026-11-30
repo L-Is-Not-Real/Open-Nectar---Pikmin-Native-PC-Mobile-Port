@@ -216,7 +216,7 @@ int pcVsFieldPikis(int player)
 		Creature* c = *heads;
 		if (c->mObjType == OBJTYPE_Pikihead && static_cast<PikiHeadItem*>(c)->mPcOwner == player) count++;
 	}
-	for (int color = PikiMinColor; color < PikiColorCount; color++) {
+	for (int color = PikiMinColor; color < 3; color++) {
 		GoalItem* goal = itemMgr->pcGetContainer(color, player);
 		if (goal) count += goal->mPikisToExit;
 	}
