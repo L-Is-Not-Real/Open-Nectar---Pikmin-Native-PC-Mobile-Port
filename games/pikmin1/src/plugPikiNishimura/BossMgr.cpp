@@ -23,6 +23,7 @@
 #include "netplay/pc_netplay_present.h"
 #include <cstdio>
 #include <cstdlib>
+#include "gameflow.h"
 #endif
 
 /**
