@@ -34,18 +34,21 @@
 #include "zen/Math.h"
 
 Colour Piki::pikiColors[6] = {
-	Colour(0, 50, 255, 255),  // blue
-	Colour(255, 30, 0, 255),  // red
-	Colour(255, 210, 0, 255), // yellow
-	Colour(255, 255, 255, 0), // white
+	Colour(0, 50, 255, 255),    // blue
+	Colour(255, 30, 0, 255),    // red
+	Colour(255, 210, 0, 255),   // yellow
+	Colour(150, 0, 255, 255),   // purple
+	Colour(255, 255, 255, 255), // white
+	Colour(255, 255, 255, 0),   // Kinoko (sem cor)
 };
 
 Colour Piki::kinokoColors[6] = {
-	Colour(40, 0, 80, 255),   // deep purple
-	Colour(40, 0, 80, 255),   // deep purple
-	Colour(40, 0, 80, 255),   // deep purple
-	Colour(40, 0, 80, 255),   // deep purple
-	Colour(255, 255, 255, 0), // white
+	Colour(40, 0, 80, 255), // deep purple
+	Colour(40, 0, 80, 255), // deep purple
+	Colour(40, 0, 80, 255), // deep purple
+	Colour(40, 0, 80, 255), // deep purple
+	Colour(40, 0, 80, 255), // deep purple
+	Colour(40, 0, 80, 255), // deep purple
 };
 
 bool Piki::directDumpMode;
