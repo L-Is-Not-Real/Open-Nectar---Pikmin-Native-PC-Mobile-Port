@@ -66,9 +66,13 @@ void Pom::init(immut Vector3f&)
  */
 void Pom::setColor(int color)
 {
-	mColor = color;
-	if (mColor < PikiMinColor || mColor > PikiMaxColor) {
-		mColor = NsMathI::getRand(3);
+	if (color >= 10) {
+		mColor = color - 10; // cor forçada pelo mod: 13 = roxo, 14 = branco
+	} else {
+		mColor = color;
+		if (mColor < PikiMinColor || mColor > Yellow) {
+			mColor = NsMathI::getRand(3);
+		}
 	}
 
 	mShapeObject->mShape->makeInstance(mAnimatedMaterials, 0);
@@ -113,7 +117,7 @@ void Pom::refresh(Graphics& gfx)
 		gfx.mCamera->mLookAtMtx.multiplyTo(mWorldMtx, mtx);
 		mAnimator.updateContext();
 
-		f32 dynAnimType = mColor;
+		f32 dynAnimType = (mColor == Purple) ? (f32)Red : (mColor == White) ? (f32)Blue : (f32)mColor;
 		mAnimatedMaterials.animate(&dynAnimType);
 		mShapeObject->mShape->updateAnim(gfx, mtx, nullptr, this);
 		mCollInfo->updateInfo(gfx, false);
