@@ -171,7 +171,8 @@ WorldInventory captureWorld()
 	Iterator seeds(itemMgr->getPikiHeadMgr());
 	CI_LOOP(seeds)
 	{
-		if (seed && seed->mSeedColor >= PikiMinColor && seed->mSeedColor <= Yellow) w.colours[seed->mSeedColor].sprouts…
+		PikiHeadItem* seed = static_cast<PikiHeadItem*>(*seeds);
+        if (seed && seed->mSeedColor >= PikiMinColor && seed->mSeedColor <= Yellow) w.colours[seed->mSeedColor].sprouts++;
 	}
 	PikiHeadMgr* seedMgr = itemMgr->getPikiHeadMgr();
 	w.seedCapacity       = seedMgr && seedMgr->getSize() < seedMgr->getMax();
