@@ -724,7 +724,15 @@ Creature* BossMgr::create(int genBossID, BirthInfo& birthInfo, GenObjectBoss* ge
 				boss->initBoss(birthInfo, OBJTYPE_Pom);
 				boss->init(birthInfo.mPosition);
 				setBossParam(boss, genBoss);
-				static_cast<Pom*>(boss)->setColor(genBoss->mItemColour);
+				int pomColour = genBoss->mItemColour;
+#if defined(PIKI_PC_PORT)
+			if (flowCont.mCurrentStage) {
+				const int pomStage = flowCont.mCurrentStage->mStageID;
+				if (pomStage == STAGE_Cave && pomColour == Yellow) pomColour = 10 + White;
+				else if (pomStage == STAGE_Yakushima && pomColour == Red) pomColour = 10 + Purple;
+			}
+#endif
+			static_cast<Pom*>(boss)->setColor(pomColour);
 			}
 		}
 		break;
